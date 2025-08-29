@@ -1,0 +1,97 @@
+.bannerContainer {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 40px;
+  background: #f4f4f4;
+  color: #000000;
+}
+ 
+  .contentWrapper {
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-right: 20px;
+  }
+ 
+  .title {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+  }
+ 
+  .subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    line-height: 1.5;
+  }
+ 
+  .buttonsContainer {
+    display: flex;
+    gap: 15px;
+  }
+ 
+  .primaryButton {
+    background: linear-gradient(#0097b2, #7ed957);;
+    color: #ffffff;
+    padding: 22px 60px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+ 
+  .primaryButton:hover {
+    background-color: #e0e0e0;
+    transform: translateY(-2px);
+  }
+ 
+  .imageWrapper {
+    max-width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+ 
+  .bannerImage {
+    width: 60%;
+    max-width: 500px;
+    height: 40%;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+  }
+ 
+  .bannerImage:hover {
+    transform: scale(1.05);
+  }
+ 
+  @media (max-width: 768px) {
+    .bannerContainer {
+      flex-direction: column;
+      padding: 40px 20px;
+    }
+ 
+    .contentWrapper {
+      max-width: 100%;
+      align-items: center;
+      text-align: center;
+      padding: 0;
+    }
+ 
+    .imageWrapper {
+      max-width: 100%;
+      margin-top: 30px;
+    }
+ 
+    .bannerImage {
+      max-width: 100%;
+    }
+  }

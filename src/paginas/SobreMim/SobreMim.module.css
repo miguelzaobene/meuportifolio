@@ -1,0 +1,30 @@
+.conteudo {
+  margin: 4rem 10%;
+  color: rgb(0, 0, 0);
+}
+ 
+.conteudo h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  line-height: 5rem;
+  text-align: center;
+}
+ 
+.foto {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  float: left;
+  margin-right: 20px;
+}
+ 
+.conteudo p {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  text-align: justify;
+}
+ 
+.paragrafo{
+  margin-bottom: 250px;
+}
